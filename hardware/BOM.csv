@@ -1,0 +1,11 @@
+Item,Role,Part or requirement,Status,Next evidence
+U1 bench,MCU and BLE,Seeed XIAO nRF52840 Sense,Existing,Board revision and QSPI JEDEC ID
+U2 bench,External IMU,User-owned breakout with headers,Existing model unconfirmed,Photo or datasheet and WHO_AM_I
+SD bench,Continuous reference logging,Existing SPI microSD module,Existing per user,Coexistence throughput and power
+Wiring bench,USB and short I2C wires,Existing prototype wiring if compatible,Inspect,Pinout and external pull-up check
+A01 reference,Prior carrier,BAi_V1_A01 29.30 x 37.60 mm,Rev A01 PCB source audited,Physical board and assembly status
+Core BLE module,Compact package candidate,Raytac MDBT50Q-1MEN 10.5 x 15.5 x 2.05 mm,Candidate only,RF reference placement height cost and supply
+Core IMU,Range candidate,ST LSM6DSV320XTR used in A01,Candidate only,Capture saturation and shock evidence
+Core storage,Event capture or continuous storage,Capacity based on recording workload,Open,Actual bytes per second and events per session
+Core cell,Run time and charging,Protected 1S cell selected against average and peak current,Open,Current logs and dimensional envelope
+Core enclosure,Universal circular core,Diameter 28 x 10 mm or tighter under evaluation,Static gauges ready,Grip checks CAD stack-up and retention testing
